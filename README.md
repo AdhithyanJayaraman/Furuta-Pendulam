@@ -63,7 +63,12 @@ I used **PPO** from Stable-Baselines3 with an `MlpPolicy` (two hidden layers) be
 
 - **Balancing:** The pendulum stayed upright for all 1000 steps in every test episode, with a reward of ~2000.
 - **Swing-up, Run 1:** Learned to swing up early, but the evaluation reward oscillated heavily during training and the pendulum mostly spun round and round. Testing three checkpoints for 50 episodes each showed two were good and one was bad despite being only 200k steps apart—the good ones were lucky, not stable.
+
+  ![Swing-up Run 1 Eval Reward](assets/run1_eval_reward.png)
+
 - **Swing-up, Run 2 (Final):** Changed the reward and trained with smaller, steadier updates (8 parallel envs, decaying learning rate, tighter clip range). Evaluation reward rose to ~910 by 900k steps and stayed steady, ending at ~922. It swings up and balances consistently.
+
+  ![Swing-up Run 2 Eval Reward](assets/run2_eval_reward.png)
 
 ---
 
