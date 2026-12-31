@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Training checkpoints, eval logs, and TensorBoard logs
+swingup_balancing/checkpoints/
+swingup_balancing/checkpoints_v2/
+swingup_balancing/best_model_v2/
+swingup_balancing/best_model_second_training.py/
+swingup_balancing/eval_logs/
+swingup_balancing/eval_logs_v2/
+swingup_balancing/logs/
+swingup_balancing/vecnorm_v2.pkl
+
+# Earlier v1 swing-up scripts (superseded by *_v2.py)
+swingup_balancing/swingup_env.py
+swingup_balancing/swingup_train.py
+swingup_balancing/swingup_train_log_tensorboard.py
+swingup_balancing/swingup_test.py
+swingup_balancing/swingup_evaluation_three_checkpoints.py
