@@ -1,5 +1,9 @@
 
 
+https://github.com/user-attachments/assets/8d1919b9-cf1f-401d-bae3-c091982a6cd2
+
+
+
 # Furuta Pendulum Balancing using Reinforcement Learning
 
 ## Overview
